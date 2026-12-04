@@ -1,0 +1,48 @@
+@font-face {
+    font-family: 'Dancing Script';
+    src: url('czcionki/DancingScript-Regular.woff2') format('woff2'),
+        url('czcionki/DancingScript-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+*{
+    font-family: 'Dancing Script',sans-serif;
+    font-size: 120%;
+    text-align: center;
+}
+
+body{
+    display: grid;
+    grid-template-areas: 'hOne hTwo'
+                        'hOne section'
+                        'aside section'
+                        'footer footer';
+    grid-template-columns: 30% 70%;
+}
+
+header,aside{
+    background-color: rosybrown;
+}
+
+aside{
+    text-align: left;
+    height: 350px;
+}
+
+.hTwo{
+    background-color: rosybrown;
+    height: 100px;
+}
+
+section{
+    height: 550px; 
+    overflow: visible;
+}
+
+label{
+    line-height: 50px;
+}

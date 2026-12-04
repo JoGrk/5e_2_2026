@@ -1,0 +1,72 @@
+*{
+    font-family: 'Century Gothic' 'Arial';
+}
+
+body{
+    background-color: blanchedalmond;
+}
+
+header, footer{
+    background-color: sienna;
+    color: white;
+    padding: 5px;
+    text-align: center;
+    font-size: 130%;
+}
+
+main{
+    display: grid;
+    grid-template-areas: 'left div nav'
+                         'left div right';
+    grid-template-columns: 35% 15% 50%;
+}
+
+div{
+    grid-area: div;
+}
+
+.left{
+    grid-area: left;
+    background-color: navajowhite;
+    margin: 10px;
+    padding: 20px;
+    height: 400px;
+    box-shadow: 5px 5px 10px dimgray;
+}
+
+nav{
+    grid-area: nav;
+    height: 50px;
+}
+
+.right{
+    grid-area: right;
+    height: 420px;
+    overflow: auto;
+}
+
+img{
+    width: 100px;
+}
+
+input, button{
+    margin-top: 20px;
+}
+
+li{
+    display: inline-block;
+}
+
+img{
+    width: 10%;
+    overflow: left;
+}
+
+a{
+    color: sienna;
+    margin-right: 30px;
+}
+
+a:hover{
+    color: #4C1911;    
+}

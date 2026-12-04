@@ -3,6 +3,11 @@ const ulE = document.querySelector('ul')
 function deleteList(){
     const liList = document.querySelectorAll('li')
     // mamy złapane wszystkie li, obsłużyć kliknięcie na przycisku, aby przekreślić tekst 
+    liList.forEach(liE => {
+     liE.firstElementChild.addEventListener('click',e=>{
+        liE.style.textDecoration='line-through'
+     })
+    });
 }
 
 deleteList()

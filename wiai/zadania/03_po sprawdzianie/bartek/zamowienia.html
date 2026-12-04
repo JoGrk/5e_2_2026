@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotografia</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="skrypt.js"defer></script>
+</head>
+<body>
+    <header>
+        <h1>Fotografua artysyczna</h1>
+    </header>
+
+    <section class="imgs">
+        <img src="1.jpg" alt="obrazy do sprzedaż">
+        <img src="2.jpg" alt="obrazy do sprzedaż">
+        <img src="3.jpg" alt="obrazy do sprzedaż">
+        <img src="4.jpg" alt="obrazy do sprzedaż">
+        <img src="5.jpg" alt="obrazy do sprzedaż">
+        <img src="6.jpg" alt="obrazy do sprzedaż">
+        <img src="7.jpg" alt="obrazy do sprzedaż">
+        <img src="8.jpg" alt="obrazy do sprzedaż">
+        <img src="9.jpg" alt="obrazy do sprzedaż">
+        <img src="10.jpg" alt="obrazy do sprzedaż">
+    </section>
+
+    <main>
+
+        <section class="left">
+            <h3>Zamowienie</h3>
+
+            <label for="ch-img">Wybierz obraz</label>
+            <input type="file" id="file-img" accept="image/jpeg"> <br>
+
+            <label for="num-img">Liczba kopii</label>
+            <input type="number" name="num-img" id="num-img"> <br>
+
+            <input type="radio" name="type-img" id="papier-bl" value="1.5">
+            <label for="papier-bl">Papier Blyszczacy</label> <br>
+
+            <input type="radio" name="type-img" id="papier-mat" value="2">
+            <label for="papier-mat">Papier matowy</label> <br>
+
+            <button>Dodaj do koszyka</button>
+        </section>
+
+        <div></div>
+
+        <nav>
+            <ul>
+                <li><a href="regulamin.html">Regulami</a></li>
+                <li><a href="uslugi.html">Usługi</a></li>
+                <li><a href="https://pixabay.com">Zdjecia</a></li>
+            </ul>
+        </nav>
+
+
+
+        <section class="right">
+            <h3>Koszyk</h3>
+            <div class="divSkr">
+          
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Autor strony: Bartosz Lipkowski</p>
+    </footer>
+</body>
+</html>

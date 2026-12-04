@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tatuaże</title>
+    <link rel="stylesheet" href="styl.css">
+    <script src="skrypt.js" defer></script>
+</head>
+<body>
+    <header class="hOne">
+        <img src="logo.png" alt="salon">
+    </header>
+
+    <header class="hTwo">
+        <h1>Studio Tatuażu</h1>
+    </header>
+
+    <aside>
+        <h3>Dodaj wzór</h3>
+        <label for="pattern">Wzór:</label>
+        <input type="file" name="pattern" id="pattern" accept="image/png">
+        <label for="color">Kolor:</label>
+        <select name="color" id="color">
+            <option value="black">Czarny</option>
+            <option value="red">Czerwony</option>
+            <option value="green">Zielony</option>
+            <option value="blue">Niebieski</option>
+        </select>
+        <label for="price">Cena:</label>
+        <input type="number" name="price" id="price">
+        <button>Dodaj wzór</button>
+    </aside>    
+
+    <section>
+        <h2>Galeria</h2>
+        <img src="smok.png" alt="smok.png" class="miniatury">
+        <img src="koliber.png" alt="koliber.png" class="miniatury">
+    </section>
+
+    <footer>
+        <p>Autor strony:</p>
+    </footer>
+</body>
+</html>
