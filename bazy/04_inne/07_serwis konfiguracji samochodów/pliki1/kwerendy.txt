@@ -1,0 +1,27 @@
+-- Zapytanie 1: wybierające pierwsze 15 rekordów, jedynie pola: marka, model, cena dla pojazdów, których marka to BM posortowane malejąco według ceny 
+
+select marka, model, cena
+from pojazdy
+where marka = 'BM'
+ORDER BY cena DESC;
+
+-- − Zapytanie 2: liczące średnią cenę pojazdów oraz wybierające najdroższy pojazd dla modelu „meta”. Nazwy kolumn (aliasy) odpowiednio: „Średnia cena”, „Maksymalna cena”  
+
+SELECT AVG(cena) AS 'Srednia cena', MAX(cena) AS 'Maksymalna cena'
+FROM pojazdy  
+WHERE model ='meta';
+
+-- − Zapytanie 3: wybierające z tabeli pojazdy jedynie pola: marka, model, cena oraz odpowiadające im z tabeli kolory pola: nazwa, doplata dla modelu „alfa”. Należy posłużyć się relacją 
+
+SELECT marka, model, cena, kolory.nazwa, kolory.doplata
+FROM pojazdy
+    INNER JOIN kolory USING(id)
+WHERE doplata = 'alfa';
+
+-- − Zapytanie 4: losujące dwa dowolne rekordy z tabeli pojazdy i wybierające jedynie markę, model i cenę 
+
+SELECT marka, model, cena
+FROM pojazdy
+ORDER BY RAND()
+LIMIT 2;
+

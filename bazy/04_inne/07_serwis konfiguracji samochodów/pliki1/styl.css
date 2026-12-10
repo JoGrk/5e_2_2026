@@ -1,0 +1,18 @@
+*{
+    text-align: center;
+    font-family: Helvetica, sans-serif;
+}
+
+header, nav, footer{
+    color: white;
+    padding: 2px;
+}
+
+header, footer{
+    background-color: darkgreen;
+}
+
+nav{
+    background-color: forestgreen;
+}
+
